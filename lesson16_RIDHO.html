@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube Tooltip</title>
+    <style>
+      body{
+    font-family: Arial;
+    padding: 50px;
+}
+
+.video-preview{
+    width: 320px;
+}
+
+.thumbnail{
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.video-info-grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.channel-picture-container{
+    position: relative;
+    display: inline-block;
+}
+
+.channel-picture{
+    width: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.channel-tooltip{
+    background-color: white;
+    width: 220px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 12px;
+    border-radius: 8px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.25);
+
+    position: absolute;
+    top: 50px;
+    left: 0;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: opacity 0.15s;
+}
+
+.channel-picture-container:hover .channel-tooltip{
+    opacity: 1;
+}
+
+.tooltip-picture{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.tooltip-name{
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.tooltip-subs{
+    color: rgb(96,96,96);
+    font-size: 14px;
+}
+
+.video-title{
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 20px;
+}
+
+.video-author,
+.video-stats{
+    color: rgb(96,96,96);
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="video-preview">
+
+    <img class="thumbnail" src="speed3.png">
+
+    <div class="video-info-grid">
+
+        <div class="channel-picture-container">
+            <img class="channel-picture" src="speed2.png">
+
+            <div class="channel-tooltip">
+                <img class="tooltip-picture" src="speed1.png">
+
+                <div>
+                    <div class="tooltip-name">
+                        Markiplier
+                    </div>
+
+                    <div class="tooltip-subs">
+                        30M subscribers
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-info">
+            <p class="video-title">
+                Try Not To Laugh Challenge #9
+            </p>
+
+            <p class="video-author">
+                Markiplier
+            </p>
+
+            <p class="video-stats">
+                19M views · 4 years ago
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

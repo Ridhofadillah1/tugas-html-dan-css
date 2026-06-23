@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lesson 9-11</title>
+    <style>
+      body {
+        font-family: Arial;
+        margin: 20px;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        background: red;
+        margin-bottom: 10px;
+      }
+
+      .circle {
+        width: 100px;
+        height: 100px;
+        background: green;
+        border-radius: 50%;
+        margin-bottom: 20px;
+      }
+
+      .card {
+        border: 1px solid gray;
+        padding: 10px;
+        width: 250px;
+        margin-bottom: 20px;
+      }
+
+      .yt-box {
+        background: black;
+        color: white;
+        padding: 15px;
+        width: 300px;
+        margin-bottom: 20px;
+      }
+      .yt-box .title {
+        font-weight: bold;
+      }
+
+      .tweet-box {
+        padding: 10px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+        width: 350px;
+        margin-bottom: 20px;
+      }
+      .avatar {
+        width: 40px;
+        border-radius: 50%;
+        vertical-align: middle;
+      }
+      .tweet-box input {
+        border: none;
+        outline: none;
+      }
+      .tweet-box button {
+        background: #1da1f2;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+      }
+
+      .profile {
+        width: 150px;
+        border: 1px solid #ccc;
+        padding: 10px;
+        display: inline-block;
+        margin-right: 10px;
+        margin-bottom: 20px;
+      }
+      .profile img {
+        width: 100%;
+      }
+      .name {
+        font-weight: bold;
+      }
+      .mutual {
+        color: gray;
+        font-size: 12px;
+      }
+      .profile button {
+        background: #1877f2;
+        color: white;
+        border: none;
+        padding: 5px;
+      }
+
+      .google {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+      .search {
+        width: 300px;
+        padding: 10px;
+        margin: 10px;
+      }
+
+      .container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+      .container img {
+        width: 80px;
+        border-radius: 50%;
+      }
+      .info {
+        flex: 1;
+      }
+
+      .item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      .item img {
+        width: 60px;
+        border-radius: 50%;
+      }
+
+      .cards .profile {
+        display: inline-block;
+      }
+
+      .grid1 {
+        display: grid;
+        grid-template-columns: 200px 75px;
+        margin-bottom: 20px;
+      }
+      .grid1 div {
+        background: lightblue;
+        padding: 10px;
+      }
+
+      .grid2 {
+        display: grid;
+        grid-template-columns: 50px 1fr 75px;
+        margin-bottom: 20px;
+      }
+      .grid2 div {
+        background: lightpink;
+        padding: 10px;
+      }
+
+      .grid3 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 20px;
+        row-gap: 10px;
+      }
+      .grid3 div {
+        background: lightgray;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Lesson 9</h2>
+
+    <div class="box"></div>
+    <div class="circle"></div>
+
+    <div class="card">
+      <p>Satisfied with our service?</p>
+      <button>Yes</button>
+      <button>No</button>
+    </div>
+
+    <div class="yt-box">
+      <p class="title">Install YouTube Music</p>
+      <p>Add YouTube Music to your desktop for quick access</p>
+    </div>
+
+    <div class="tweet-box">
+      <img src="mahoraga.jpg" class="avatar" />
+      <input type="text" placeholder="What's happening?" />
+      <button>Tweet</button>
+    </div>
+
+    <div>
+      <div class="profile">
+        <img src="mahoraga.jpg" />
+        <p class="name">Oliver</p>
+        <p class="mutual">2 mutual friends</p>
+        <button>Add Friend</button>
+      </div>
+
+      <div class="profile">
+        <img src="mahoraga.jpg" />
+        <p class="name">Mimi</p>
+        <p class="mutual">3 mutual friends</p>
+        <button>Add Friend</button>
+      </div>
+    </div>
+
+    <div class="google">
+      <img
+        src="mahoraga.jpg"
+        width="200"
+      />
+      <br />
+      <input type="text" class="search" />
+      <br />
+      <button>Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+
+    <h2>Lesson 10</h2>
+
+    <div class="container">
+      <img src="mahoraga.jpg" />
+      <div class="info">
+        <p><b>Oliver</b></p>
+        <p>the cat</p>
+        <p>Popular</p>
+      </div>
+      <button>Follow</button>
+    </div>
+
+    <div class="item">
+      <img src="mahoraga.jpg" />
+      <div>
+        <p><b>Mimi</b></p>
+        <p>Popular</p>
+      </div>
+      <button>Follow</button>
+    </div>
+
+    <h2>Lesson 11</h2>
+
+    <div class="grid1">
+      <div>200px</div>
+      <div>75px</div>
+    </div>
+
+    <div class="grid2">
+      <div>50px</div>
+      <div>auto</div>
+      <div>75px</div>
+    </div>
+
+    <div class="grid3">
+      <div>col1</div>
+      <div>col2</div>
+      <div>col3</div>
+      <div>col4</div>
+      <div>col1</div>
+      <div>col2</div>
+      <div>col3</div>
+      <div>col4</div>
+    </div>
+  </body>
+</html>

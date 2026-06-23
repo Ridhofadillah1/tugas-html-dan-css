@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ridho- YouTube Clone</title>
+  <style>
+  body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: rgb(248, 248, 248);
+  margin: 0;
+  padding: 20px;
+}
+
+.baris {
+  display: flex;
+  justify-content: flex-start;
+  margin-right: 550px;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+.thumbnail-container {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.thumbnail {
+  border-radius: 12px;
+  display: block;
+  flex-shrink: 0;
+  width: 500px;
+}
+
+.video-time {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background-color: black;
+  color: white;
+  padding: 4px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+  width: 36px;
+  height: 36px;
+  border-radius: 50px;
+}
+
+
+.video-title-link {
+  text-decoration: none;
+  color: black;
+}
+
+.video-title {
+  margin-top: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+
+.video-author, .video-stats {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin: 0;
+}
+
+
+.video-title-link:hover {
+  text-decoration: underline;
+}
+
+.profile-container {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+.channel-tooltip {
+  position: absolute;
+  background-color: white;
+  width: 220px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  z-index: 100;
+  
+  top: 50px; 
+  left: 0;
+
+  opacity: 0;
+  pointer-events: none; 
+  transition: opacity 0.2s ease;
+}
+
+.profile-container:hover .channel-tooltip {
+  opacity: 1;
+}
+
+.tooltip-profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  margin-right: 12px;
+}
+
+.tooltip-name {
+  font-weight: bold;
+  font-size: 16px;
+  color: black;
+}
+
+.tooltip-stats {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin-top: 2px;
+}
+
+.video-title {
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.video-author, .video-stats {
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+}
+
+@media (min-width: 1000px) {
+  .video-title {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .video-author,
+  .video-stats {
+    font-size: 14px;
+  }
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+</style>
+  <link rel="stylesheet" href="lesson17.css">
+</head>
+<body>
+
+  <div class="video-grid">
+
+    <div class="video-card">
+      <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="thumbnail-link">
+        <div class="thumbnail-container">
+          <img class="thumbnail" src="https://img.youtube.com/vi/n2RNcPRtAiY/maxresdefault.jpg">
+          <div class="video-time">14:20</div>
+        </div>
+      </a>
+
+      <div class="video-info-grid">
+        <div class="channel-picture">
+          <div class="profile-container">
+            <a href="https://www.youtube.com/@mkbhd" target="_blank">
+              <img class="profile-picture" src="speed1.png" alt="MKBHD">
+            </a>
+            <div class="channel-tooltip">
+              <img class="tooltip-profile-pic" src="speed1.png">
+              <div class="tooltip-info">
+                <div class="tooltip-name">Marques Brownlee</div>
+                <div class="tooltip-stats">18.5M subscribers</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-info">
+          <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+          <p class="video-author">Marques Brownlee</p>
+          <p class="video-stats">3.4M views · 6 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <a href="https://youtu.be/mP0RAo9SKZk" target="_blank" class="thumbnail-link">
+        <div class="thumbnail-container">
+          <img class="thumbnail" src="https://img.youtube.com/vi/mP0RAo9SKZk/maxresdefault.jpg">
+          <div class="video-time">8:22</div>
+        </div>
+      </a>
+
+      <div class="video-info-grid">
+        <div class="channel-picture">
+          <div class="profile-container">
+            <a href="https://www.youtube.com/@markiplier" target="_blank">
+              <img class="profile-picture" src="speed2.png" alt="Markiplier">
+            </a>
+            <div class="channel-tooltip">
+              <img class="tooltip-profile-pic" src="speed3.png">
+              <div class="tooltip-info">
+                <div class="tooltip-name">Markiplier</div>
+                <div class="tooltip-stats">30M subscribers</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-info">
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stats">21M views · 8 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" class="thumbnail-link">
+        <div class="thumbnail-container">
+          <img class="thumbnail" src="https://img.youtube.com/vi/FgjPQQeTh1w/maxresdefault.jpg">
+          <div class="video-time">9:13</div>
+        </div>
+      </a>
+
+      <div class="video-info-grid">
+        <div class="channel-picture">
+          <div class="profile-container">
+            <a href="https://www.youtube.com/@SSSniperWolf" target="_blank">
+              <img class="profile-picture" src="speed3.png">
+            </a>
+            <div class="channel-tooltip">
+              <img class="tooltip-profile-pic" src="speed3.png">
+              <div class="tooltip-info">
+                <div class="tooltip-name">SSSniperWolf</div>
+                <div class="tooltip-stats">34.M subscribers</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-info">
+          <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
+          <p class="video-author">SSSniperWolf</p>
+          <p class="video-stats">12M views · 1 year ago</p>
+        </div>
+      </div>
+    </div>
+
+  </div> 
+</body>
+</html>
